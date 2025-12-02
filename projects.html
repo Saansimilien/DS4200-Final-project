@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Title Information -->
+    <title>second_page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+
+    <h2>My Projects</h2>
+    
+    <h3>Identifying the Cluster</h3>
+    
+    <img src="cluster.png" width="600">
+    
+    <p>
+        It is currently unknown how many species within Alphaproteobacteria have the GTA cluster. My main goal starting in this lab was to find a way to reliably identify which species have GTAs within them and determine the location of the gene cluster within these GTA contain species. Through this I aimed to build up a database of species with and without GTAs for future analysis. 
+    </p>
+
+    <p>
+        My data comes from the NCBI database. Starting from there I pulled all the complete genomes from Alphaproteobacteria. That came out to be a few thousand species to look through!
+    </p>
+
+    <p>
+        Inside each genome there are annotated genes. These genes are a massive "string" of different amino acids. If I have a specific gene in mind, Gene X, I can compare the similarity of Amino Acids to a random gene to determine if they are related. 
+    </p>
+
+    <p>
+        On a individual level, this method is not perfectly accurate with plenty of false positives and negatives. However, since GTAs are encoded by a colinear group of genes (all the genes that construct the GTA appear in order right next to each other on the genome), I created a program that takes each and every gene in the original cluster and finds similar genes. From there, we can find regions within the genome where there are several "hits", genes similar to the original spatially close together. 
+    </p>
+
+    <p>
+        This would lead us to believe that there is a cluster of very similar genes, thus the GTA cluster we are looking for. All that remains is to catalogue and visualize them. 
+    </p>
+    
+    <h3>Miscellaneous Work</h3>
+    <ul>
+        <li>Bioinformatics Processing Pathway: Convert into raw .sam files to .wig files</li>
+        <li>Alignment of Wig Files: Using .csv of start and end positions of genes, convert hits for given bp to hits for each gene</li>
+        <li>Wrapper for GTA Hunter: GTA Hunter was a SVM created by a separate lab that identified GTAs. I created a wrapper that would allow me to scrub many thousands of different genomes for GTAs by making the program multithreaded. </li>
+        <li>Real Time Optical Density Calculator: Bacteria grow in a shaking flask, slowly changing the opacity of the liquid. By tracking this change in opacity, we can determine the change in bacterial growth overtime. A prototype has been made, but now we must link the opacity change to actual bacterial population size. </li>
+    </ul>
+
+    <img src="graffiti.png" width="200">
+</body>
+</html>

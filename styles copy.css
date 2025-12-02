@@ -1,0 +1,29 @@
+/* Change background color */
+body {
+    background-color: #0d0124;
+}
+
+/* Change text color and font */
+body {
+    color: #f5ebdf;
+    font-family: Arial;
+}
+
+/* Add space around everything */
+body {
+    padding: 40px;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* Make links a different color */
+a {
+    color: #c7a8ff;
+}
